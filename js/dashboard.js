@@ -14,14 +14,14 @@ var TREE_URL = "php/tree.php";
 var SHOP_URL = "php/shop.php";
 var WEATHER_URL = "php/weather.php";
 
-// Delete saved ticket and username and sends browser to login.html
+// Delete saved ticket and username and send browser to login.html
 function redirectToLogin() {
     localStorage.removeItem("ticket");
     localStorage.removeItem("username");
     window.location.href = "login.html";
 }
 
-// Take the script to call, the values to send, and a callback function to run when returns arrive
+// Take the script to call, the values to send, and a callback function to run when reply arrives
 function request(url, params, callback) {
 
     // Create a request object
@@ -45,13 +45,13 @@ function request(url, params, callback) {
             return;
         }
 
-        // If the ticket is good
+        // If the request succeeded
         if (req.status === 200) {
 
-            // Turn reply into JSON
+            // Turn reply text into JSON
             var data = JSON.parse(req.responseText);
 
-            // If there is a problem, write it to the console
+            // If there is a problem, write it to the console and stop
             if (data.error || data.success === false) {
                 console.log(data.message || data.error);
                 return;
@@ -321,7 +321,7 @@ function setupNavigation() {
     }
 }
 
-// Start the weather and streak
+// Start the weather and streak, then load the tree, coins and shop once the streak is back
 function refreshDashboard() {
     loadWeather();
     loadStreak(function() {
