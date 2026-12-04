@@ -16,11 +16,11 @@ Table of Members
   index.html          |   stylesheet.css       |     Fully completed:        |   habits.php
   calendar.html       |   homepage.html        |     mail_config.php         |   shop.php
   landing.css.        |   dashboard.css        |     session.php             |   tree.php
-  login.css           |   habits.html          |     login.php               |   calendar.php
-  calendar.js         |   habits.css           |     register.php            |
-  calendar_react.js   |   habits.js            |     weather.php             |
-  login.html          |   settings.html        |     db.php                  |
-  register.html       |                        |     user_time.php           |
+  login.css           |   dashboard.js         |     login.php               |   calendar.php
+  calendar.js         |   habits.html          |     register.php            |
+  calendar_react.js   |   habits.css           |     weather.php             |
+  login.html          |   habits.js            |     db.php                  |
+  register.html       |   settings.html        |     user_time.php           |
   login.js            |   settings.css         |     helped with:            |
   register.js         |   settings.js          |     dashboard.js            |
                       |   change-password.html |     calendar.js             |
